@@ -1318,3 +1318,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (max-width: 380px) {
   .brand-text small { display: none; }
 }
+
+@media (max-width: 355px) {
+  .container { width: min(100% - 1.5rem, var(--container)); }
+  .brand-text { display: none; }
+}
