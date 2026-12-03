@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#0F1D32"/>
+  <rect x="5" y="5" width="54" height="54" rx="10" fill="none" stroke="#C99A4E" stroke-width="1.8" stroke-opacity="0.85"/>
+  <text x="32" y="39" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="25" fill="#FAF9F6" letter-spacing="0.5">PZ</text>
+  <rect x="23" y="45" width="18" height="2.2" rx="1.1" fill="#C99A4E"/>
+</svg>

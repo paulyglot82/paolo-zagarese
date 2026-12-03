@@ -1,0 +1,53 @@
+{
+  "name": "Paolo Zagarese — Poliglotta & Language Coach",
+  "short_name": "P. Zagarese",
+  "description": "Poliglotta e Language Coach a Torre del Greco (NA) e online. Inglese C2 (Cambridge CPE, TEFL 120h), Spagnolo C1 (SIELE 844/1000), Francese B2, Tedesco A2 (Goethe 88/100) e Meta AI Voice.",
+  "lang": "it-IT",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0F1D32",
+  "theme_color": "#0F1D32",
+  "categories": ["education", "business"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Certificazioni",
+      "short_name": "Certificati",
+      "url": "/#certificazioni",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Contatti",
+      "short_name": "Contatti",
+      "url": "/#contatti",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "English Version",
+      "short_name": "English",
+      "url": "/en/",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

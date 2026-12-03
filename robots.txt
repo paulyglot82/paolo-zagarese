@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paolo-zagarese.vercel.app/sitemap.xml
