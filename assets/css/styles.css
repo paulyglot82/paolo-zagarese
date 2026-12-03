@@ -559,7 +559,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
    ========================================================================== */
 .lang-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 1.25rem;
 }
 
@@ -1286,14 +1286,35 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 
 @media (max-width: 600px) {
+  .header-inner { min-height: 62px; gap: 0.65rem; }
+  .brand { gap: 0.55rem; min-width: 0; }
+  .brand-mark { width: 34px; height: 34px; font-size: 0.88rem; border-radius: 9px; }
+  .brand-text strong { font-size: 0.96rem; white-space: nowrap; }
+  .brand-text small { font-size: 0.64rem; white-space: nowrap; }
+  .header-actions { gap: 0.38rem; flex-shrink: 0; }
+  .icon-btn { width: 34px; height: 34px; }
+  .lang-pill { padding: 0.24rem 0.5rem; font-size: 0.7rem; }
+
+  .hero { padding: 1.75rem 0 3rem; }
+  .hero-portrait { max-width: 260px; }
+  .portrait-frame::before { inset: 8px -8px -8px 8px; }
+  .portrait-badge { left: 10px; right: 10px; bottom: 10px; padding: 0.6rem 0.8rem; border-radius: 11px; }
+  .portrait-badge .mono-tag { font-size: 0.67rem; }
+  .portrait-badge span:last-child { font-size: 0.72rem; }
+  .eyebrow { font-size: 0.74rem; padding: 0.32rem 0.72rem; margin-bottom: 1rem; }
+  .hero-cta .btn { width: 100%; }
+
   .hero-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem 0.75rem;
   }
-  .portrait-frame::before { inset: 10px -8px -8px 10px; }
   .ai-spotlight { flex-direction: column; }
   .story-timeline::before { left: 20px; }
   .story-item { grid-template-columns: 42px minmax(0, 1fr); gap: 0.9rem; }
   .story-marker { width: 42px; height: 42px; }
   .story-card { padding: 1.25rem; }
+}
+
+@media (max-width: 380px) {
+  .brand-text small { display: none; }
 }
