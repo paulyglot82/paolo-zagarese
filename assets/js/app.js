@@ -145,11 +145,11 @@
       const topic = (form.elements.topic?.value || '').trim();
       const message = (form.elements.message?.value || '').trim();
 
-      if (!name || !message) {
+      if (!name || !topic || !message) {
         if (feedback) {
           feedback.textContent = isEn
-            ? 'Please enter your name and a short message first.'
-            : 'Inserisci il tuo nome e un breve messaggio per continuare.';
+            ? 'Please enter your name, topic, and a short message first.'
+            : 'Inserisci il tuo nome, argomento e un breve messaggio per continuare.';
         }
         return;
       }
