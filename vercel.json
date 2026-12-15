@@ -4,7 +4,7 @@
     {
       "source": "/:path*",
       "destination": "https://paolozagarese.vercel.app/:path*",
-      "permanent": true,
+      "statusCode": 301,
       "has": [
         {
           "type": "host",
