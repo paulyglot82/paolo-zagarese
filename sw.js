@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'pz-pwa-v5';
+const CACHE_VERSION = 'pz-pwa-v6';
 const PRECACHE_URLS = [
   '/',
   '/en/',

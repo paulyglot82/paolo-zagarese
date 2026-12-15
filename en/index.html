@@ -194,23 +194,33 @@
 
         <figure class="hero-portrait reveal">
           <div class="portrait-frame">
-            <video
-              class="hero-video"
-              controls
-              preload="metadata"
-              playsinline
-              poster="/assets/img/paolo-zagarese-portrait.webp"
-              aria-label="Video introduction by Paolo Zagarese"
-            >
-              <source src="/assets/video/welcome.mp4" type="video/mp4">
-              Your browser does not support HTML5 video playback.
-            </video>
+            <picture>
+              <source srcset="/assets/img/paolo-zagarese-portrait-480.webp 480w, /assets/img/paolo-zagarese-portrait.webp 900w" sizes="(max-width: 768px) 88vw, 440px" type="image/webp">
+              <img src="/assets/img/paolo-zagarese-portrait.jpg" alt="Professional portrait of Paolo Zagarese, polyglot and language coach" width="900" height="908" fetchpriority="high" decoding="async">
+            </picture>
             <div class="portrait-badge">
               <span class="mono-tag">EN C2 &middot; ES C1 &middot; FR B2 &middot; DE A2</span>
               <span>Verified official certifications</span>
             </div>
           </div>
         </figure>
+      </div>
+    </section>
+
+    <!-- Video Introduction -->
+    <section class="section section-alt video-section" id="video">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Introduction</span>
+          <h2>Let’s get to know each other</h2>
+          <p>A short video to discover my journey and my approach to languages.</p>
+        </div>
+        <div class="video-frame reveal">
+          <video controls preload="metadata" playsinline poster="/assets/img/og-image.jpg" aria-label="Video introduction by Paolo Zagarese">
+            <source src="/assets/video/welcome.mp4" type="video/mp4">
+            Your browser does not support HTML5 video playback.
+          </video>
+        </div>
       </div>
     </section>
 

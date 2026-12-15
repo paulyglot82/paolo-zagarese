@@ -475,8 +475,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 
 .portrait-frame picture,
-.portrait-frame img,
-.portrait-frame .hero-video {
+.portrait-frame img {
   position: relative;
   z-index: 1;
   width: 100%;
@@ -486,9 +485,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
   box-shadow: var(--shadow-lg);
 }
 
-.portrait-frame .hero-video {
+.video-frame {
+  width: min(100%, 900px);
+  margin-inline: auto;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: #0F1D32;
+  box-shadow: var(--shadow-lg);
+}
+.video-frame video {
   display: block;
-  background: var(--ink);
+  width: 100%;
+  max-height: min(72vh, 560px);
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
 }
 
 .portrait-badge {
