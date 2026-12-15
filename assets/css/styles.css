@@ -485,21 +485,18 @@ button, input, select, textarea { font: inherit; color: inherit; }
   box-shadow: var(--shadow-lg);
 }
 
-.video-frame {
+.audio-player-frame {
   width: min(100%, 900px);
   margin-inline: auto;
   overflow: hidden;
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: #0F1D32;
-  box-shadow: var(--shadow-lg);
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
 }
-.video-frame video {
+.audio-player-frame audio {
   display: block;
   width: 100%;
-  max-height: min(72vh, 560px);
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
 }
 
 .portrait-badge {
