@@ -475,7 +475,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 
 .portrait-frame picture,
-.portrait-frame img {
+.portrait-frame img,
+.portrait-frame .hero-video {
   position: relative;
   z-index: 1;
   width: 100%;
@@ -483,6 +484,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
   object-fit: cover;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
+}
+
+.portrait-frame .hero-video {
+  display: block;
+  background: var(--ink);
 }
 
 .portrait-badge {
